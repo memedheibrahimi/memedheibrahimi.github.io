@@ -2,7 +2,6 @@
 layout: page
 permalink: /team/
 title: team
-description: The people I work with at Politecnico di Milano.
 nav: true
 nav_order: 3
 ---
@@ -26,12 +25,3 @@ If you are a student at Politecnico di Milano interested in a thesis on these to
 - **Ali Edareh**, machine learning-based anomaly detection with fiber sensing
 - **Marco Groppetti**, semiconductor optical amplifiers (SOAs) and hollow-core fiber
 - **Giorgio Messina**, coexistence of classical and quantum key distribution (QKD) channels with hollow-core fiber
-
----
-
-## Close collaborators
-
-- **[Massimo Tornatore](https://tornatore.faculty.polimi.it/)**, Full Professor
-- **[Francesco Musumeci](https://musumeci.faculty.polimi.it/)**, Associate Professor
-- **Giovanni Simone Sticca**, postdoctoral researcher
-- **Hao Zhou**, PhD student
